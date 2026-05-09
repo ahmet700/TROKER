@@ -1,2 +1,3 @@
 # TROKER
-Windows Açılışında Dosyaya Açılış Zamamnını Yazar
+Windows Açılışında Dosyaya Açılış Zamanını Yazar
+Dosya Yolu: C:\StartupLog.txt
