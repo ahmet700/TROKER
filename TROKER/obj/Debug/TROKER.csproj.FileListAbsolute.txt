@@ -1,0 +1,8 @@
+C:\Users\admin\source\repos\TROKER\TROKER\bin\Debug\TROKER.exe.config
+C:\Users\admin\source\repos\TROKER\TROKER\bin\Debug\TROKER.exe
+C:\Users\admin\source\repos\TROKER\TROKER\bin\Debug\TROKER.pdb
+C:\Users\admin\source\repos\TROKER\TROKER\obj\Debug\TROKER.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\TROKER\TROKER\obj\Debug\TROKER.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\TROKER\TROKER\obj\Debug\TROKER.exe
+C:\Users\admin\source\repos\TROKER\TROKER\obj\Debug\TROKER.pdb
+C:\Users\admin\source\repos\TROKER\TROKER\obj\Debug\TROKER.exe.config
